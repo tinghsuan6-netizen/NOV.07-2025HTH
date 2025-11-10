@@ -72,4 +72,7 @@ def delete_student():
     print("Following row is delete:",delete)
     conn.commit()
 
+button_delete = tk.Button(root, text="Delete", command=delete_student)
+button_delete.pack(pady=25)
+
 root.mainloop() #must be put to the end of programming code
